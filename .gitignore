@@ -1,0 +1,11 @@
+.venv/
+venv/
+*.csv
+cleaned_data/
+transformed_data/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*.log
+.ipynb_checkpoints/
