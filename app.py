@@ -1,4 +1,4 @@
-
+﻿
 
 import streamlit as st
 import pandas as pd
@@ -6,21 +6,16 @@ import psycopg2
 
 st.set_page_config(
     page_title="Olist Analytics",
-    page_icon="📊",
+    page_icon="ðŸ“Š",
     layout="wide"
 )
 
-st.title("📊 Olist E-Commerce Analytics")
+st.title("ðŸ“Š Olist E-Commerce Analytics")
 st.caption("Brazilian E-Commerce Business Intelligence Dashboard")
 
 @st.cache_resource
 def get_connection():
-    return psycopg2.connect(
-        host="localhost",
-        database="olist_ecommerce",
-        user="postgres",
-        password=st.secrets["db_password"]
-    )
+    return psycopg2.connect(st.secrets["database_url"])
 
 def load_data(query):
     with get_connection() as conn:
@@ -98,3 +93,4 @@ try:
 except Exception as e:
     st.error("Dashboard could not load its data.")
     st.exception(e)
+

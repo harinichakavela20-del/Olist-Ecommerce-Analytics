@@ -11,3 +11,6 @@ __pycache__/
 .ipynb_checkpoints/
 
 .streamlit/secrets.toml
+
+# PostgreSQL database backups
+*.dump
